@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم - سوق هيت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>لوحة إدارة السوق</h1>
+  </header>
+
+  <section class="product-section">
+    <h2>📦 إضافة منتج جديد</h2>
+    <form id="add-product-form">
+      <input type="text" id="product-name" placeholder="اسم المنتج" required>
+      <input type="number" id="product-price" placeholder="السعر" required>
+      <input type="file" id="product-image" accept="image/*" required>
+      <button type="submit" class="btn-add">إضافة</button>
+    </form>
+  </section>
+
+  <section class="product-list" id="product-list-admin"></section>
+
+  <section class="orders-section">
+    <h2>📋 الطلبات المستلمة</h2>
+    <div id="orders"></div>
+  </section>
+
+  <section class="profit-section">
+    <h2>💰 الأرباح الكلية</h2>
+    <p id="total-profit">0 د.ع</p>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
